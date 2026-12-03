@@ -1,27 +1,17 @@
 # M-Bec
 
-Landing page da **M-Bec**, loja de roupas em Borborema/SP. O site apresenta as categorias da loja, diferenciais, depoimentos reais do Google, localização, horários e um caminho direto para o atendimento pelo WhatsApp.
+Landing page da **M-Bec**, loja de tecnologia, acessórios, roupas e variedades em Borborema/SP (M-Bec Mix). O site apresenta as categorias da loja, diferenciais, depoimentos reais do Google, localização, horários e um caminho direto para o atendimento pelo WhatsApp.
 
 ## Sobre o projeto
 
-- **Público:** moradores de Borborema/SP e região, homens, mulheres e famílias.
-- **Proposta:** moda moderna, confortável e com bom caimento sem precisar viajar para centros maiores.
+- **Público:** moradores de Borborema/SP e região.
+- **Proposta:** tecnologia e acessórios em destaque, além de assistência técnica, roupas e variedades.
 - **Ação principal:** falar com a loja no WhatsApp para ver novidades, consultar tamanhos ou combinar uma visita.
 - **Stack:** HTML, CSS e JavaScript puros, sem build e sem dependências.
 
 ## Seções
 
-1. Navbar fixa com menu mobile
-2. Hero com chamada principal e prova social
-3. Faixa rolante de categorias
-4. Categorias: feminino, masculino, infantil, calçados e acessórios
-5. Atendimento personalizado
-6. Diferenciais
-7. Depoimentos com nota 5,0 no Google
-8. Sobre a loja
-9. Localização com mapa e horário de funcionamento
-10. Chamada final e rodapé
-11. Botão flutuante de WhatsApp
+Navbar, hero, faixa de categorias, categorias, atendimento, diferenciais, assistência técnica, depoimentos, sobre, localização, chamada final, rodapé e botão de WhatsApp.
 
 ## Estrutura
 
@@ -33,6 +23,7 @@ Landing page da **M-Bec**, loja de roupas em Borborema/SP. O site apresenta as c
     ├── css
     │   └── styles.css
     ├── img
+    │   ├── loja-*.jpg      (fotos reais da loja)
     │   ├── hero.jpg
     │   ├── feminino.jpg
     │   ├── masculino.jpg
@@ -79,7 +70,7 @@ git push origin main
 
 ## Personalização
 
-- **Cores:** variáveis no topo de `assets/css/styles.css` (`--ink`, `--paper`, `--blue`).
+- **Cores:** variáveis no topo de `assets/css/styles.css` (`--navy`, `--blue`, `--red`).
 - **WhatsApp:** substitua `5516997642472` nos links `wa.me`.
 - **Textos e depoimentos:** em `index.html`.
 - **Imagens:** substitua os arquivos em `assets/img` mantendo os nomes.
@@ -89,7 +80,7 @@ git push origin main
 - HTML semântico, link de pular conteúdo e navegação por teclado.
 - Contraste de cores, foco visível e respeito a `prefers-reduced-motion`.
 - Imagens com dimensões declaradas, `loading="lazy"` e compressão otimizada.
-- SEO com metatags Open Graph, Twitter Card e dados estruturados `ClothingStore`.
+- SEO com metatags Open Graph, Twitter Card e dados estruturados `ElectronicsStore` e `ClothingStore`.
 - Status de aberto/fechado calculado no horário de Brasília.
 
 ## Créditos
