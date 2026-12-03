@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://davin170.github.io/M-Bec/sitemap.xml
