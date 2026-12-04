@@ -1,0 +1,9 @@
+{
+  "name": "mbec-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional M-Bec Mix com painel /admin — Vercel Functions + Firebase Firestore",
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}

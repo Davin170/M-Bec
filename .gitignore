@@ -1,3 +1,38 @@
+# ============================================================
+# SEGREDOS / CREDENCIAIS — NUNCA envie para o GitHub
+# ============================================================
+.env
+.env.*
+!.env.example
+firebase*.json
+*.firebase.json
+*serviceaccount*.json
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+*adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+credentials*.json
+secrets*.json
+*private*.pem
+.vercel
+
+# ============================================================
+# Dependências e build
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.cache/
+dist/
+build/
+
+# ============================================================
+# Sistema e editores
+# ============================================================
 .DS_Store
 Thumbs.db
-*.log
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#04245c">
+<title>Painel · M-Bec Mix</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+<!-- ================= LOGIN ================= -->
+<div class="auth" id="authView">
+  <form class="auth__card" id="loginForm" autocomplete="off">
+    <span class="auth__brand">M-<b>Bec</b> Mix</span>
+    <h1>Painel administrativo</h1>
+    <p class="muted">Digite a senha para editar o site e ver as métricas de visitas.</p>
+
+    <label class="field">
+      <span>Senha</span>
+      <input type="password" id="password" name="password" autocomplete="current-password" required>
+    </label>
+
+    <p class="error" id="loginError" role="alert" hidden></p>
+
+    <button class="btn btn--primary btn--block" type="submit" id="loginBtn">Entrar</button>
+  </form>
+</div>
+
+<!-- ================= APLICATIVO ================= -->
+<div class="app" id="appView" hidden>
+  <header class="topbar">
+    <span class="topbar__brand">M-<b>Bec</b> Mix <em>· painel</em></span>
+    <div class="topbar__actions">
+      <span class="topbar__hint" id="configHint" hidden></span>
+      <button class="btn btn--ghost" id="logoutBtn" type="button">Sair</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Seções do painel">
+    <button class="tab is-active" data-tab="dash" type="button" role="tab" aria-selected="true">Painel</button>
+    <button class="tab" data-tab="editor" type="button" role="tab" aria-selected="false">Editar site</button>
+  </nav>
+
+  <main>
+    <!-- ---------- PAINEL DE RASTREAMENTO ---------- -->
+    <section class="panel" id="tab-dash" role="tabpanel">
+      <div class="panel__head">
+        <div>
+          <h1>Rastreamento</h1>
+          <p class="muted" id="dashUpdated">Carregando…</p>
+        </div>
+        <button class="btn btn--outline" id="refreshDash" type="button">Atualizar</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span class="stat__label">Visitas · 7 dias</span><strong class="stat__num" id="sVisits">–</strong></div>
+        <div class="stat"><span class="stat__label">Cliques · 7 dias</span><strong class="stat__num" id="sClicks">–</strong></div>
+        <div class="stat stat--good"><span class="stat__label">Avançaram p/ WhatsApp</span><strong class="stat__num" id="sRedirects">–</strong></div>
+        <div class="stat stat--warn"><span class="stat__label">Saíram sem agir</span><strong class="stat__num" id="sLeaves">–</strong></div>
+      </div>
+
+      <div class="grid2">
+        <div class="box">
+          <h2>Últimos 14 dias</h2>
+          <div class="tableWrap">
+            <table id="daysTable">
+              <thead><tr><th>Dia</th><th>Visitas</th><th>Cliques</th><th>Avanços</th><th>Saídas</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="box">
+          <h2>Atividade recente <span class="muted">(25 últimas)</span></h2>
+          <div class="tableWrap">
+            <table id="eventsTable">
+              <thead><tr><th>Quando</th><th>O que</th><th>Local</th><th>IP</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- EDITOR ---------- -->
+    <section class="panel" id="tab-editor" role="tabpanel" hidden>
+      <div class="panel__head">
+        <div>
+          <h1>Editar textos e fotos</h1>
+          <p class="muted">Salve e o site público passa a usar o novo conteúdo (os visitantes veem em até ~5 minutos).</p>
+        </div>
+        <div class="panel__actions">
+          <button class="btn btn--outline" id="resetAll" type="button">Restaurar tudo</button>
+          <button class="btn btn--primary" id="saveAll" type="button" disabled>Salvar alterações</button>
+        </div>
+      </div>
+
+      <p class="notice">
+        Em textos você pode usar <code>&lt;br&gt;</code> para quebra de linha e <code>&lt;strong&gt;</code> para negrito.
+        Campos com ícone (botões, títulos com símbolo) aceitam apenas texto simples.
+        Fotos podem ser trocadas por <b>URL</b> ou por <b>arquivo</b> (até 2,5&nbsp;MB).
+      </p>
+
+      <div id="editorGroups"><p class="muted">Carregando…</p></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</div>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>
