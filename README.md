@@ -25,7 +25,9 @@ Navbar, hero, faixa de categorias, categorias, atendimento, diferenciais, assist
     ├── img
     │   ├── loja-*.jpg      (fotos reais da loja)
     │   ├── hero.jpg
-    │   ├── feminino.jpg
+    │   ├── roupas.jpg
+    │   ├── fones.jpg
+    │   ├── assistencia.png
     │   ├── masculino.jpg
     │   ├── infantil.jpg
     │   ├── acessorios.jpg
@@ -85,7 +87,7 @@ git push origin main
 
 ## Créditos
 
-Fotografias ilustrativas de [Pexels](https://www.pexels.com) e [Unsplash](https://unsplash.com). Tipografia [Montserrat](https://fonts.google.com/specimen/Montserrat), via Google Fonts.
+Fotos da loja e imagens cedidas pela M-Bec. Tipografia [Montserrat](https://fonts.google.com/specimen/Montserrat), via Google Fonts.
 
 ---
 
