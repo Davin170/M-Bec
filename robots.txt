@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://davin170.github.io/M-Bec/sitemap.xml
+Sitemap: https://mbecmix.vercel.app/sitemap.xml
